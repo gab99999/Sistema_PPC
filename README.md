@@ -426,16 +426,11 @@ Os testes cobrem regras de matriz e de equivalência, permissões por curso e po
 
 ## Capturas de tela
 
-<!--
-Sugestões de capturas (usar apenas dados fictícios):
-- docs/img/painel-institucional.png — painel institucional
-- docs/img/completude-ppc.png — completude e revisão de seções de um PPC
-- docs/img/edicao-secao.png — editor de uma seção, com os destaques
-- docs/img/matriz-referencia.png — edição de uma matriz de referência
-- docs/img/aplicacao-matriz.png — pré-visualização da aplicação de uma matriz
-- docs/img/fluxograma.png — fluxograma curricular
-- docs/img/importacoes.png — tela de importações (simulação e confirmação)
--->
+![Inicio](anotacoes/media/inicio.png)
+![Edição PPC](anotacoes/media/edicao_ppc.png)
+![Biblioteca](anotacoes/media/biblioteca.png)
+![Painel Institucional](anotacoes/media/painel_institucional.png)
+
 
 ## Roadmap
 
