@@ -445,5 +445,11 @@ Próximos passos considerados:
 
 ## Autoria e licença
 
-<!-- Autoria: preencher antes de publicar. -->
-<!-- Licença: preencher antes de publicar. -->
+Programado e testado por Gabriel Rodrigues Alves.
+
+© 2026 Universidade Federal de Catalão (UFCAT) — Todos os direitos reservados.
+
+Este software e a documentação associada são confidenciais e de propriedade
+exclusiva de Gabriel e a Universidade Federal de Catalão. É proibida a cópia, modificação, distribuição, 
+sublicenciamento ou uso comercial sem autorização prévia
+e expressa por escrito.
